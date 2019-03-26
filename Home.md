@@ -6,6 +6,6 @@ There is also [CMake support](https://github.com/bbidulock/icewm/blob/icewm-1-4-
 Platform specific instructions:
 * [Ubuntu 16.04](https://github.com/bbidulock/icewm/issues/222)
 * [OpenBSD 6.2](https://github.com/bbidulock/icewm/issues/200)
-* [RHEL & Fedora](https://github.com/bbidulock/icewm/issues/338)
+* [RHEL 8 & Fedora 29](https://github.com/bbidulock/icewm/issues/338)
 
 IceWM [screenshots](https://ice-wm.org/screenshots)
