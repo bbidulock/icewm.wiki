@@ -7,6 +7,7 @@ Platform specific instructions:
 * [Ubuntu 16.04](https://github.com/bbidulock/icewm/issues/222)
 * [OpenBSD 6.2](https://github.com/bbidulock/icewm/issues/200)
 * [RHEL 8, Fedora 29](https://github.com/bbidulock/icewm/issues/338)
+* [FreeBSD 12.1](https://github.com/bbidulock/icewm/issues/397)
 
 IceWM [screenshots](https://ice-wm.org/screenshots).
 
