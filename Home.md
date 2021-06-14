@@ -14,3 +14,5 @@ IceWM [screenshots](https://ice-wm.org/screenshots).
 [Distributions](https://github.com/bbidulock/icewm/issues/359) with up-to-date IceWM.
 
 [Instructions](https://github.com/bbidulock/icewm/issues/335) for adding tiling to IceWM.
+
+How to [change the icon](https://github.com/bbidulock/icewm/issues/470) of a running program.
