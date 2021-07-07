@@ -5,7 +5,7 @@ There is also [CMake support](https://github.com/bbidulock/icewm/blob/icewm-1-4-
 
 Platform specific instructions:
 * [Ubuntu 16.04](https://github.com/bbidulock/icewm/issues/222)
-* [OpenBSD 6.2](https://github.com/bbidulock/icewm/issues/200)
+* [OpenBSD 6.2](https://github.com/bbidulock/icewm/issues/200) + [autotools reminder](https://troglobit.com/2017/06/06/install-git-in-openbsd/)
 * [RHEL 8, Fedora 29](https://github.com/bbidulock/icewm/issues/338)
 * [FreeBSD 12.1](https://github.com/bbidulock/icewm/issues/397)
 
