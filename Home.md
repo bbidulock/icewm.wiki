@@ -18,3 +18,5 @@ IceWM [screenshots](https://ice-wm.org/screenshots).
 How to [change the icon](https://github.com/bbidulock/icewm/issues/470) of a running program.
 
 How to [automatically update](https://github.com/bbidulock/icewm/issues/599) the preferences file.
+
+How to [set DPI and theme for HiDPI displays](https://github.com/bbidulock/icewm/issues/288).
