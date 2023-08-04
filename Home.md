@@ -8,6 +8,7 @@ Platform specific instructions:
 * [OpenBSD 6.2](https://github.com/bbidulock/icewm/issues/200) + [autotools reminder](https://troglobit.com/2017/06/06/install-git-in-openbsd/)
 * [RHEL 8, Fedora 29](https://github.com/bbidulock/icewm/issues/338)
 * [FreeBSD 12.1](https://github.com/bbidulock/icewm/issues/397)
+* [Termux (Android)](https://github.com/bbidulock/icewm/issues/741)
 
 IceWM [screenshots](https://ice-wm.org/screenshots).
 
