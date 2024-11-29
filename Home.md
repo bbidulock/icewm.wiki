@@ -1,5 +1,7 @@
 [![IceWM logo](https://ice-wm.org/images/logom.jpg)](https://ice-wm.org)
 
+When reporting an issue, please include the version number and provide at least on concrete example. Make it easy for us to quickly reproduce your problem.
+
 For installation instructions see [the README](https://github.com/bbidulock/icewm). 
 There is also [CMake support](https://github.com/bbidulock/icewm/blob/icewm-1-4-BRANCH/INSTALL.cmakebuild).
 
@@ -12,11 +14,7 @@ Platform specific instructions:
 
 IceWM [screenshots](https://ice-wm.org/screenshots).
 
-[Distributions](https://github.com/bbidulock/icewm/issues/359) with up-to-date IceWM.
-
-[Instructions](https://github.com/bbidulock/icewm/issues/335) for adding tiling to IceWM.
-
-How to [change the icon](https://github.com/bbidulock/icewm/issues/470) of a running program.
+[Distributions](https://repology.org/project/icewm/versions) with up-to-date IceWM.
 
 How to [automatically update](https://github.com/bbidulock/icewm/issues/599) the preferences file.
 
