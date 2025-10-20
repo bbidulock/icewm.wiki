@@ -1,6 +1,6 @@
 [![IceWM logo](https://ice-wm.org/images/logom.jpg)](https://ice-wm.org)
 
-When reporting an issue, please include the version number and provide at least on concrete example. Make it easy for us to quickly reproduce your problem.
+To report an issue, include the _version number_ and examples that **are reproducable** for us. It is _recommended_ to first consult with [A.I.](https://chat.mistral.ai/chat) and read the [docs](https://ice-wm.org/man).
 
 For installation instructions see [the README](https://github.com/bbidulock/icewm). 
 There is also [CMake support](https://github.com/bbidulock/icewm/blob/icewm-1-4-BRANCH/INSTALL.cmakebuild).
